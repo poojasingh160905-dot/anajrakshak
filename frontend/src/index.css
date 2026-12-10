@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, sans-serif;
+  }
+
+  h1, h2, .font-display {
+    font-family: 'Playfair Display', 'Noto Sans Devanagari', Georgia, serif;
+  }
+}
+
+/* Custom scrollbar for dark agricultural theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #06110d;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f4d3b;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2b6850;
+}
+
+/* Clean A4 printable advisory styles */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-sheet {
+    display: block !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+    border: 2px solid #14532d !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+    padding: 20px !important;
+  }
+}
