@@ -9,5 +9,8 @@ ml-service/__pycache__/
 ml-service/**/__pycache__/
 *.pyc
 .DS_Store
+.vercel
 _archive_previous/
 _smartfarm_backup/
+
+.vercel
